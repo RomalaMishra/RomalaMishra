@@ -29,8 +29,9 @@
 ---
 
 ## About Me:
-- I currently work at **Barclays** as a Software Engineer in Pune, India.
-- I did my **B.Tech** in **Electronics and Instrumentation Engineering** at **NIT Rourkela**.  
+- I'm currently doing my Masters in Robotics at Carnegie Mellon University.
+- Previously I worked at **Barclays** as a Software Developer in Pune, India.
+- I did my **B.Tech** in **Electronics and Instrumentation Engineering** at **NIT Rourkela** graduating in June 2025.  
 - Restoring vision, designing perception and guiding robots to understand the world.  
 - Happiest when a Python script compiles without errors.
 
