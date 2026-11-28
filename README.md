@@ -2,7 +2,7 @@
 <h3 align="center"> Computer Vision | Deep Learning | Robot Navigation | Human-Robot Interaction</h3>
 
 <p align="center">
-  <a href="https://romalamishra.github.io/" target="_blank" rel="noopener noreferrer" style="margin: 0 10px; text-decoration: none; color: #1E90FF;">
+  <a href="https://romalamishra.github.io/simpleportfolio/" target="_blank" rel="noopener noreferrer" style="margin: 0 10px; text-decoration: none; color: #1E90FF;">
     Website
   </a> | 
 
