@@ -29,7 +29,7 @@
 ---
 
 ## About Me:
-- I'm currently doing my Masters in Robotics at Carnegie Mellon University.
+- I'm currently pursuing my Masters in Robotics at Carnegie Mellon University.
 - Previously I worked at **Barclays** as a Software Developer in Pune, India.
 - I did my **B.Tech** in **Electronics and Instrumentation Engineering** at **NIT Rourkela**, graduating in June 2025.  
 - Restoring vision, designing perception and guiding robots to understand the world.  
